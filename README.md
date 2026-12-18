@@ -65,7 +65,7 @@ Histórico completo em [CHANGELOG.md](CHANGELOG.md).
 ## Autor e links
 
 **José Rodrigues dos Santos Neto** — Técnico em Telecomunicações (CRT-RN),
-graduado em Gestão da TI, especialista em Segurança da Informação e em
+Tecnólogo em Gestão da Tecnologia da Informação — FASUL Educacional, especialista em Segurança da Informação e em
 Engenharia de Redes e Telecomunicações, candidato ao Mestrado em Sistemas
 de Telecomunicações do PPgEEC/UFRN, criador do Safe Core SOC Lab.
 
