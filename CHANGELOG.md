@@ -3,6 +3,20 @@
 Datas no fuso America/Fortaleza. Este é o histórico público do projeto;
 o código-fonte do firmware é privado.
 
+## 2026-12-25 — Firmware v2.0 (privado)
+
+### Corrigido/adicionado
+- Watchdog com monitoramento funcional dos subsistemas e recuperação de
+  SD/rádio após falha; boot autônomo sem espera por monitor serial.
+- Log versionado e autenticado, com rotação, recuperação de escrita
+  interrompida e decodificador verificador.
+- Receptor pareado com validação criptográfica e anti-replay
+  persistente; nonce sem reuso entre partidas.
+- Qualidade de GPS (idade, precisão e satélites), testes host e
+  ambiente de build reproduzível com versões fixadas.
+- Validação em hardware real continua pendente; nenhum código-fonte foi
+  publicado nesta vitrine.
+
 ## 2026-12-17 — Documentação pública
 
 ### Adicionado

@@ -52,11 +52,15 @@ Detalhes em [docs/ARQUITETURA.md](docs/ARQUITETURA.md) e a montagem em
 
 ## Estado do projeto
 
-- Firmware corrigido após auditoria interna em dezembro de 2026: filas
-  separadas por destino, chaves fora do código, autenticação do log
-  cobrindo IV + texto cifrado e anti-replay no alerta.
-- Primeira compilação na bancada do operador, já com as chaves próprias
-  do dispositivo.
+- Firmware v2.0 corrigido após auditoria interna em dezembro de 2026:
+  filas separadas por destino, chaves fora do código, log versionado e
+  autenticado com rotação e recuperação de escrita interrompida,
+  decodificador verificador, receptor pareado com anti-replay
+  persistente, watchdog com monitoramento funcional, testes host e
+  ambiente de build reproduzível.
+- Validação em hardware real ainda pendente: compilação na bancada do
+  operador, com as chaves próprias do dispositivo, e medições de rádio,
+  consumo e recuperação de falha.
 - Para produção, a recomendação é ativar o Secure Boot V2 nativo do
   ESP32, com a chave de assinatura fora de qualquer repositório.
 

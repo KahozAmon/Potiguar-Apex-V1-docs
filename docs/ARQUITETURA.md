@@ -36,18 +36,21 @@ GPS NEO-6M ──UART2──▶ tarefa de leitura GPS
 
 ## Segurança do log (SD)
 
-- Cada registro é cifrado com **AES-256-CBC** com IV próprio por registro.
-- A integridade é garantida por **HMAC-SHA256** sobre IV + texto cifrado
-  (encrypt-then-MAC): qualquer adulteração do cartão é detectável na
-  leitura.
+- Cada registro versionado é cifrado com **AES-256-CBC** com IV próprio.
+- A integridade é garantida por **HMAC-SHA256** sobre cabeçalho, IV e
+  texto cifrado (encrypt-then-MAC): qualquer adulteração do cartão é
+  detectável na leitura, antes de decifrar. Há rotação de arquivo e
+  recuperação de escrita interrompida.
 - O conteúdo inclui instante UTC, latitude, longitude e velocidade.
 
 ## Segurança do alerta (rádio)
 
 - Pacote compacto cifrado e autenticado com **AES-256-GCM**.
-- O nonce combina um sal gerado a cada partida com um contador
-  monotônico: o receptor rejeita pacotes repetidos ou fora de ordem
-  (**anti-replay**).
+- O nonce combina um contador de partidas persistente com um contador
+  de pacotes, sem reuso entre reinicializações; o cabeçalho do pacote é
+  autenticado junto ao payload. O receptor pareado valida a
+  autenticação e rejeita pacotes repetidos ou fora de ordem com estado
+  persistente próprio (**anti-replay**).
 
 ## Gestão de chaves
 
