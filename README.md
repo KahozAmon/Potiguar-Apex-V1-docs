@@ -38,8 +38,10 @@ GPS NEO-6M ──UART──▶ ESP32 (FreeRTOS)
                         └─▶ fila de alerta ──▶ NRF24L01+ (pacote AES-256-GCM)
 ```
 
-Detalhes em [docs/ARQUITETURA.md](docs/ARQUITETURA.md) e a montagem em
-[docs/HARDWARE-E-PINAGEM.md](docs/HARDWARE-E-PINAGEM.md).
+Detalhes em [docs/ARQUITETURA.md](docs/ARQUITETURA.md), a montagem em
+[docs/HARDWARE-E-PINAGEM.md](docs/HARDWARE-E-PINAGEM.md) e fotos do
+hardware real em [docs/GALERIA.md](docs/GALERIA.md) — Potiguar
+Apex-3 v1.0 em testes de bancada, com o GPS integrado depois.
 
 ## Hardware
 

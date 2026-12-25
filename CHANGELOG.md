@@ -3,6 +3,16 @@
 Datas no fuso America/Fortaleza. Este é o histórico público do projeto;
 o código-fonte do firmware é privado.
 
+## 2026-12-25 — Galeria e roadmap de robustez
+
+- Fotos curadas do hardware real (Apex-3 v1.0 em bancada) na
+  [galeria](docs/GALERIA.md), recortadas e sem metadados; cartaz
+  antigo com versão/alegações incorretas descartado.
+- Roadmap institucional de robustez iniciado no repositório privado:
+  hardware, rádio/mesh com medição honesta, GPS anti-spoof/jamming,
+  Secure Boot/flash encryption, caixa-preta com cadeia de custódia,
+  controle de missão/auditoria, defesa RF e homologação.
+
 ## 2026-12-25 — Firmware v2.0 (privado)
 
 ### Corrigido/adicionado
